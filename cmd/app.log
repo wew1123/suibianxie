@@ -1,0 +1,82 @@
+2026/03/08 00:25:03 这是普通日志
+2026/03/08 00:25:03 这是带换行的普通日志
+2026/03/08 00:27:19 这是普通日志
+2026/03/08 00:27:19 这是带换行的普通日志
+2026/03/08 00:27:28 ping!
+2026/03/08 00:27:34 req:  &{asd qwe zxc 5}
+2026/03/08 00:27:34 <nil>
+2026/03/08 00:28:53 这是普通日志
+2026/03/08 00:28:53 这是带换行的普通日志
+2026/03/08 00:28:56 req:  &{asd qwe zxc 5}
+2026/03/08 00:28:56 service.register user:  <nil>
+2026/03/08 00:30:19 这是普通日志
+2026/03/08 00:30:19 这是带换行的普通日志
+2026/03/08 00:30:26 req:  &{asd qwe zxc -1}
+2026/03/08 00:30:29 req:  &{asd qwe zxc 5}
+2026/03/08 00:30:29 service.register user:  <nil>
+2026/03/08 00:33:43 这是普通日志
+2026/03/08 00:33:43 这是带换行的普通日志
+2026/03/08 00:33:47 req:  &{asd qwe zxc 5}
+2026/03/08 00:33:47 service.register user:  <nil>
+2026/03/08 00:34:50 这是普通日志
+2026/03/08 00:34:50 这是带换行的普通日志
+2026/03/08 00:34:54 req:  &{asd qwe zxc 5}
+2026/03/08 00:34:54 service.register 查找用户: user:  <nil>
+2026/03/08 00:34:54 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:36:25 这是普通日志
+2026/03/08 00:36:25 这是带换行的普通日志
+2026/03/08 00:36:27 req:  &{asd qwe zxc 5}
+2026/03/08 00:36:27 dao GetUserInfoByPhone: 没找到用户phone:  zxc
+2026/03/08 00:36:27 service.register 查找用户: user:  <nil>
+2026/03/08 00:36:27 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:36:29 dao GetUserInfoByPhone: 没找到用户phone:  
+2026/03/08 00:37:40 这是普通日志
+2026/03/08 00:37:40 这是带换行的普通日志
+2026/03/08 00:37:42 req:  &{asd qwe zxc 5}
+2026/03/08 00:37:42 dao GetUserInfoByPhone: 没找到用户phone:  zxc
+2026/03/08 00:37:42 service.register 查找用户: user:  <nil>
+2026/03/08 00:37:42 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:37:44 GetUserInfo. phone:  
+2026/03/08 00:37:44 dao GetUserInfoByPhone: 没找到用户phone:  
+2026/03/08 00:39:39 这是普通日志
+2026/03/08 00:39:39 这是带换行的普通日志
+2026/03/08 00:39:42 req:  &{asd qwe zxc 5}
+2026/03/08 00:39:42 dao GetUserInfoByPhone: 没找到用户phone:  zxc
+2026/03/08 00:39:42 service.register 查找用户: user:  <nil>
+2026/03/08 00:39:42 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:39:44 api.GetUserInfo: req:  &{}
+2026/03/08 00:39:44 service.GetUserInfo req.phone:  
+2026/03/08 00:39:44 dao GetUserInfoByPhone: 没找到用户phone:  
+2026/03/08 00:40:39 这是普通日志
+2026/03/08 00:40:39 这是带换行的普通日志
+2026/03/08 00:40:44 req:  &{asd qwe zxc 5}
+2026/03/08 00:40:44 dao GetUserInfoByPhone: 没找到用户phone:  zxc
+2026/03/08 00:40:44 service.register 查找用户: user:  <nil>
+2026/03/08 00:40:44 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:40:45 api.GetUserInfo: req:  &{zxc}
+2026/03/08 00:40:45 service.GetUserInfo req.phone:  zxc
+2026/03/08 00:40:45 dao GetUserInfoByPhone: 查找用户成功 phone  zxc
+2026/03/08 00:43:06 这是普通日志
+2026/03/08 00:43:06 这是带换行的普通日志
+2026/03/08 00:43:10 ping!
+2026/03/08 00:43:23 
+ api.Register 
+2026/03/08 00:43:23 req:  &{asd qwe zxc 5}
+2026/03/08 00:43:23 
+ service.Register 
+2026/03/08 00:43:23 
+ dao.GetUserInfoByphone 
+2026/03/08 00:43:23 dao GetUserInfoByPhone: 没找到用户phone:  zxc
+2026/03/08 00:43:23 service.register 查找用户: user:  <nil>
+2026/03/08 00:43:23 service.register 注册用户: user:  &{asd qwe zxc 5}
+2026/03/08 00:43:23 
+ dao.AddUser 
+2026/03/08 00:43:44 
+ api.GetUserInfo 
+2026/03/08 00:43:44 api.GetUserInfo: req:  &{zxc}
+2026/03/08 00:43:44 
+ service.GetUserInfo 
+2026/03/08 00:43:44 service.GetUserInfo req.phone:  zxc
+2026/03/08 00:43:44 
+ dao.GetUserInfoByphone 
+2026/03/08 00:43:44 dao GetUserInfoByPhone: 查找用户成功 phone  zxc
