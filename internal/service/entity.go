@@ -11,3 +11,7 @@ type RegisterRequest struct {
 	Phone    string `json:"phone" binding:"required"`
 	Age      int    `json:"age"`
 }
+
+type GetUserInfoRequest struct {
+	Phone string `json:"Phone binding:"required"`
+}

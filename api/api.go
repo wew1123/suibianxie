@@ -16,19 +16,21 @@ func Ping(c *gin.Context) {
 
 // 注册
 func Register(c *gin.Context) {
-	var req service.RegisterRequest
+	var req *service.RegisterRequest
 	if err := c.ShouldBindJSON(&req); err != nil {
 		c.JSON(400, gin.H{
 			"code": 400,
 			"msg":  "bind error!",
 		})
+		return
 	}
 
-	if err := service.Register(&req); err != nil {
+	if err := service.Register(req); err != nil {
 		c.JSON(200, gin.H{
 			"code": "400",
 			"msg":  err.Error(),
 		})
+		return
 	}
 	// 注册成功
 	// c.JSON(200, gin.H{
@@ -56,6 +58,7 @@ func Logout(c *gin.Context) {
 
 // 获取用户信息
 func GetUserInfo(c *gin.Context) {
+	req := &service.GetUserInfoRequest{}
 
 }
 
