@@ -33,16 +33,6 @@ func Register(c *gin.Context) {
 		return
 	}
 	// 注册成功
-	// c.JSON(200, gin.H{
-	// 	"code": 200,
-	// 	"msg":  "注册成功",
-	// })
-
-	// 注册失败
-	// c.JSON(400, gin.H{
-	// 	"code": 400,
-	// 	"msg":  "注册失败",
-	// })
 
 }
 
@@ -57,10 +47,30 @@ func Logout(c *gin.Context) {
 }
 
 // 获取用户信息
-func GetUserInfo(c *gin.Context) {
-	req := &service.GetUserInfoRequest{}
+// func GetUserInfo(c *gin.Context) {
+// 	var req *service.GetUserInfoRequest
+// 	if err := c.ShouldBindJSON(&req); err != nil {
+// 		c.JSON(400, gin.H{
+// 			"code": 400,
+// 			"msg":  "error:" + err.Error(),
+// 		})
+// 		return
+// 	}
+// 	user, err := service.GetUserInfo(req)
+// 	if err != nil {
+// 		c.JSON(400, gin.H{
+// 			"code": 400,
+// 			"msg":  "error:" + err.Error(),
+// 		})
+// 		return
+// 	}
 
-}
+// 	c.JSON(200, gin.H{
+// 		"code": 200,
+// 		"msg":  user,
+// 	})
+// 	return
+// }
 
 // 更新昵称
 func UpdateUserName(c *gin.Context) {

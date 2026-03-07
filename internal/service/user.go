@@ -42,4 +42,11 @@ func Register(req *RegisterRequest) error {
 
 }
 
-func GetUserInfo(req *GetUserInfoRequest)
+// func GetUserInfo(req *GetUserInfoRequest) (*model.User, error) {
+
+// 	user, err := dao.GetUserInfoByPhone(req.Phone)
+// 	if err != nil {
+// 		return user, err
+// 	}
+// 	return user, nil
+// }
