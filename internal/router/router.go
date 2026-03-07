@@ -14,7 +14,7 @@ func InitRouterAndServe() {
 
 	// 健康检查
 	r.GET("ping", api.Ping)
-
+	r.POST("Register", api.Register)
 	port := constant.Port
 
 	r.Run(":" + strconv.Itoa(port))

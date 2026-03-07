@@ -2,6 +2,7 @@ package api
 
 import (
 	"fmt"
+	"suibianxie/internal/service"
 	"suibianxie/pkg/constant"
 
 	"github.com/gin-gonic/gin"
@@ -15,11 +16,32 @@ func Ping(c *gin.Context) {
 
 // 注册
 func Register(c *gin.Context) {
+	var req service.RegisterRequest
+	if err := c.ShouldBindJSON(&req); err != nil {
+		c.JSON(400, gin.H{
+			"code": 400,
+			"msg":  "bind error!",
+		})
+	}
 
+	if err := service.Register(&req); err != nil {
+		c.JSON(200, gin.H{
+			"code": "400",
+			"msg":  err.Error(),
+		})
+	}
 	// 注册成功
+	// c.JSON(200, gin.H{
+	// 	"code": 200,
+	// 	"msg":  "注册成功",
+	// })
 
 	// 注册失败
-	c.JSON(http)
+	// c.JSON(400, gin.H{
+	// 	"code": 400,
+	// 	"msg":  "注册失败",
+	// })
+
 }
 
 // 登录
