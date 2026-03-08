@@ -46,6 +46,22 @@ func Register(c *gin.Context) {
 
 // 登录
 func Login(c *gin.Context) {
+	log.Println("\nservice.Login: ")
+	// 绑定请求 req
+	req := &service.LoginRequest{}
+	if err := c.ShouldBindJSON(&req); err != nil {
+		log.Println("error: ", err.Error())
+		c.JSON(200, gin.H{
+			"code": 201,
+			"msg":  "err:" + err.Error(),
+		})
+		return
+	}
+	// 调用 service.Login(req) 获取 token
+
+	// 返回 token
+
+	//
 
 }
 

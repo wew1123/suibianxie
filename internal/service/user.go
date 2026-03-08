@@ -1,6 +1,7 @@
 package service
 
 import (
+	"context"
 	"fmt"
 	"log"
 	"suibianxie/internal/dao"
@@ -64,4 +65,8 @@ func GetUserInfo(req *GetUserInfoRequest) (*model.User, error) {
 		return user, err
 	}
 	return user, nil
+}
+
+func Login(ctx context.Context, req *LoginRequest) (string, error) {
+
 }
